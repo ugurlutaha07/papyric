@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="1024" height="1024">
+<title>Notka</title>
+<rect width="100" height="100" rx="24" fill="#11585a"/>
+<path fill="#9bd0b3" d="M40 22 72 21Q81 21 82 31L84 66Q85 78 75 79L41 81Z"/>
+<path fill="#ffefd2" d="M26 19 70 24Q77 25 76 33L73 56C71 66 54 80 44 81L20 78Q12 77 13.5 68L19 25Q20 18 26 19Z"/>
+<path fill="#f2ac42" d="M73 56C71 66 54 80 44 81C51 81 51 69 56 65S70 63 73 56Z"/>
+<g fill="#003b3b">
+<ellipse cx="36.5" cy="45" rx="4.8" ry="8"/>
+<ellipse cx="55.7" cy="45" rx="4.8" ry="8"/>
+</g></svg>
