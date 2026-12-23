@@ -10,7 +10,7 @@
 - Your notes stay on your device and, if you want, in iCloud Drive, Google Drive, Dropbox or OneDrive
 - An assistant on your computer that asks before it changes anything
 
-Coming soon. Found a problem or have an idea? Open an [issue](https://github.com/ugurlutaha07/papyric/issues). The source code is not public.
+Coming soon. Found a problem or have an idea? Write to [hello@papyric.app](mailto:hello@papyric.app). The source code is not public.
 
 ---
 
@@ -24,4 +24,4 @@ Coming soon. Found a problem or have an idea? Open an [issue](https://github.com
 - Notların cihazında, istersen iCloud Drive, Google Drive, Dropbox ya da OneDrive hesabında durur
 - Bilgisayarında çalışan ve bir şeyi değiştirmeden önce sana soran bir asistan
 
-Yakında. Bir sorun gördüysen ya da fikrin varsa [buraya yaz](https://github.com/ugurlutaha07/papyric/issues). Kaynak kod açık değildir.
+Yakında. Bir sorun gördüysen ya da fikrin varsa [hello@papyric.app](mailto:hello@papyric.app) adresine yaz. Kaynak kod açık değildir.
